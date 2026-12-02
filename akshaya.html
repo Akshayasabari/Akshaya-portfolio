@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #252525;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #202020;
+            color: rgb(50, 36, 206);
+            padding: 15px 7%;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #071b3c, #123d75);
+            color: white;
+            padding: 90px 8%;
+            min-height: 350px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin: 15px 0;
+        }
+
+        .hero h2 {
+            font-size: 22px;
+            font-weight: normal;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        h2 {
+            color: #190444;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        h3 {
+            margin: 15px 0 8px;
+        }
+
+        p {
+            margin-bottom: 12px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .project {
+            background: #f0f4fa;
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .contact a {
+            color: #063776;
+        }
+
+        footer {
+            background: #202020;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            .skills {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h3>My Portfolio</h3>
+    </header>
+
+    <div class="hero">
+        <p>WELCOME TO MY PORTFOLIO</p>
+        <h1>AKSHAYA S</h1>
+        <h3>Computer Science Student | Aspiring Software Developer</h3>
+        <p>B.E. Computer Science - 2nd Year</p>
+        <p>Internship Seeker</p>
+    </div>
+
+    <main>
+
+        <!-- ABOUT ME -->
+        <section>
+            <h2>Hello! Welcome to My Portfolio</h2>
+
+            <p>
+                I am a second-year B.E. Computer Science
+                student at PA COLLEGE OF ENGINEERING AND TECHNOLOGY.
+            </p>
+
+            <p>
+                I am passionate about programming,
+                technology and problem-solving.
+                I am currently learning Java, Python
+                and C programming.
+            </p>
+
+            <p>
+                I enjoy exploring new technologies
+                and building projects.
+            </p>
+        </section>
+
+        <!-- TECHNICAL SKILLS -->
+        <section>
+            <h2>My Technical Skills</h2>
+
+            <div class="skills">
+
+                <div>
+                    <h3>Programming Languages</h3>
+                    <ul>
+                        <li>Java - Beginner</li>
+                        <li>Python - Beginner</li>
+                        <li>C Programming - Beginner</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Core Skills</h3>
+                    <ul>
+                        <li>Programming Fundamentals</li>
+                        <li>Problem Solving</li>
+                        <li>Logical Thinking</li>
+                        <li>OOP Concepts</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Communication</li>
+                        <li>Teamwork</li>
+                        <li>Time Management</li>
+                        <li>Adaptability</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section>
+            <h2>My Projects</h2>
+
+            <div class="project">
+                <h3>Solar Tracking System</h3>
+
+                <p><b>Academic Project</b></p>
+
+                <p>
+                    A Solar Tracking System designed
+                    to adjust the position of a solar
+                    panel according to sunlight direction.
+                </p>
+
+                <h3>Components Used</h3>
+                <ul>
+                    <li>Solar Panel</li>
+                    <li>Arduino Uno</li>
+                    <li>Light Dependent Resistors</li>
+                    <li>Servo Motors</li>
+                    <li>Connecting Wires</li>
+                </ul>
+
+                <h3>Key Learning</h3>
+                <ul>
+                    <li>Renewable Energy Concepts</li>
+                    <li>Project Development</li>
+                    <li>Problem Solving</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+        <section>
+            <h2>Certifications & Workshops</h2>
+
+            <h3>Data Science Workshop</h3>
+            <p>
+                Participated in a Career Accelerator
+                workshop focused on Data Science.
+            </p>
+
+            <h3>UI/UX Design with AI</h3>
+            <p>
+                Attended a workshop on UI/UX Design
+                with AI.
+            </p>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact">
+            <h2>Contact Me</h2>
+
+            <p>Thank you for visiting my portfolio!</p>
+
+            <p>
+                <b>Email:</b>
+                <a href="akshayasabari1408@gmail.com">
+                    My Email
+                </a>
+            </p>
+
+            <p>
+                <b>GitHub:</b>
+                <a href="https://github.com/Akshayasabari">
+                    My GitHub
+                </a>
+            </p>
+
+            <p>
+                <b>LinkedIn:</b>
+                <a href="https://www.linkedin.com/in/Akshaya-sabarinathan-734ba6389">
+                    My LinkedIn
+                </a>
+            </p>
+
+            <p><b>Education:</b> B.E. Computer Science - 2nd Year</p>
+            <p><b>College:</b>PA COLLEGE OF ENGINEERING AND TECHNOLOGY</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 AKSHAYA | My Portfolio</p>
+    </footer>
+
+</body>
+</html>
